@@ -1,4 +1,4 @@
-# pecka-tvmc-qualification-mission
+# pecka-tvmc-script
 ROS 2 Humble state-machine qualification run for pecka_tvmc: dive, surge, turn 180 deg CW, surge back, hold depth.
 
 Setup: `pip install python-statemachine`. Put `script.py` in `pecka_tvmc/scripts/`, add it to `install(PROGRAMS ...)` in CMakeLists.txt, then:
